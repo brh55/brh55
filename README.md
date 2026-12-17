@@ -12,6 +12,12 @@ Previously I spent 4 years at [@apollographql](https://github.com/apollographql)
 
 While I try my best to maintain all of my open-source repositories, all it takes is a star and a follow to give me a little motivation :).
 
+### What I'm making
+- [TinyJawns](https://tinyjawns.com): a guide to things to do with kids in Philly, with a [Philadelphia kids events calendar](https://tinyjawns.com/calendar) and a weekly newsletter.
+- [Yomi, a family events calendar](https://yomi.tinyjawns.com) with outings picked for your kids. It's invite only for now.
+- [Earp Works](https://earpworks.com): my studio for custom software and websites in Philadelphia.
+- [Tailend Labs](https://tailendlabs.com): the company behind TinyJawns and Yomi. We collect local event data.
+
 If you are working on some cool stuff, feel free to shoot me an email, and let's connect.
 
 You can catch my shinnagians on [📹 YouTube](https://www.youtube.com/channel/UCludBg4ol9VgvHzHe-yRUXw).
