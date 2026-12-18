@@ -11,8 +11,8 @@ Hi I'm Brandon Him, living in Philadelphia. Professionally, I'm a solutions engi
 Previously I spent 4 years at [@apollographql](https://github.com/apollographql) working with complex organizations navigating APIs at scale, and worked at Okta (integrating CIAM and AuthZ for applications). At Cisco, I was a full-stack developer on a skunkworks team in the Innovation Edge group, contributing to open source projects along the way. Before that I was a front-end engineer at Urban Outfitters, and freelanced locally.
 
 ### Highlights
-- **Open source:** 82 public projects, 2,200+ GitHub stars, over 1M npm downloads.
-- **React Native:** [react-native-masonry](https://github.com/brh55/react-native-masonry) (1,370+ stars) was featured on multiple websites, alongside [react-native-open-maps](https://github.com/brh55/react-native-open-maps) and [react-native-hero](https://github.com/brh55/react-native-hero).
+- **Open source:** 82 public projects, 2,200+ GitHub stars and over 1M npm downloads. [GitRanks](https://gitranks.com/profile/brh55) ranks me #20,114 of 1.8M developers worldwide by stars, the top 1.1%.
+- **React Native:** [react-native-masonry](https://github.com/brh55/react-native-masonry) (1,370+ stars) was featured in [Codrops Collective #312](https://tympanus.net/codrops/collective/collective-312/), alongside [react-native-open-maps](https://github.com/brh55/react-native-open-maps) and [react-native-hero](https://github.com/brh55/react-native-hero).
 - **Bots and NLP:** [botkit-discord](https://github.com/brh55/botkit-discord), a Discord connector for Botkit, was featured and used across projects on Glitch.
 - **Fitbit:** at [Pixels on Ridge](https://pixelsonridge.com), my Less watch face was featured as one of the top faces of 2020 in the Fitbit Gallery.
 - **Hackathons:** 15+ hackathons, a few of them international.
