@@ -12,7 +12,7 @@ Previously I spent 4 years at [@apollographql](https://github.com/apollographql)
 
 ### Highlights
 - **Open source:** 82 public projects, 2,200+ GitHub stars and over 1M npm downloads. [GitRanks](https://gitranks.com/profile/brh55) ranks me #20,114 of 1.8M developers worldwide by stars, the top 1.1%.
-- **React Native:** [react-native-masonry](https://github.com/brh55/react-native-masonry) (1,370+ stars) was featured in [Codrops Collective #312](https://tympanus.net/codrops/collective/collective-312/), alongside [react-native-open-maps](https://github.com/brh55/react-native-open-maps) and [react-native-hero](https://github.com/brh55/react-native-hero).
+- **React Native:** [react-native-masonry](https://github.com/brh55/react-native-masonry) (1,370+ stars) was featured in [Codrops Collective #312](https://tympanus.net/codrops/collective/collective-312/). I also made [react-native-open-maps](https://github.com/brh55/react-native-open-maps) and [react-native-hero](https://github.com/brh55/react-native-hero).
 - **Bots and NLP:** [botkit-discord](https://github.com/brh55/botkit-discord), a Discord connector for Botkit, was featured and used across projects on Glitch.
 - **Fitbit:** at [Pixels on Ridge](https://pixelsonridge.com), my Less watch face was featured as one of the top faces of 2020 in the Fitbit Gallery.
 - **Hackathons:** 15+ hackathons, a few of them international.
