@@ -12,6 +12,7 @@ I'm Brandon Him, a solutions engineer at [Qodo.ai](https://qodo.ai) and an open-
 
 - **[TinyJawns](https://tinyjawns.com)**: a guide to things to do with kids in Philly, with a [Philadelphia kids events calendar](https://tinyjawns.com/calendar), a weekly newsletter with 1K+ readers, and [@tiny.jawn](https://instagram.com/tiny.jawn) on Instagram with nearly 6,000 followers.
 - **[Yomi](https://yomi.tinyjawns.com)**: a family events calendar with outings picked for your kids. Invite only for now.
+- **[Noriful](https://noriful.com)**: sign-ups, waivers and payments for people who teach kids' classes. Launching in 2027.
 - **[Tailend](https://tailend.dev)**: local event data. So far it has collected 8,000+ event listings from 1,300+ sources in Philadelphia.
 - **[Tailend Labs](https://tailendlabs.com)**: the company behind TinyJawns and Yomi.
 - **[Earp Works](https://earpworks.com)**: my studio for custom software and websites in Philadelphia.
